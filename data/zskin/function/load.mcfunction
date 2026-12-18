@@ -12,4 +12,7 @@ execute unless score #chance zskin.main matches 0.. run scoreboard players set #
 execute unless score #base zskin.main matches 0.. run scoreboard players set #base zskin.main 0
 execute unless data storage zskin:config skins run data modify storage zskin:config skins set value []
 data modify storage zskin:config migrated set value 1b
+execute unless score #active zskin.main matches 0.. run scoreboard players set #active zskin.main 0
+execute unless data storage zskin:config chances run data modify storage zskin:config chances set value {}
+execute unless data storage zskin:config chances_game run data modify storage zskin:config chances_game set value {}
 function zskin:init_teams

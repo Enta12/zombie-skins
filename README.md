@@ -18,6 +18,8 @@ Server-wide datapack: any spawned zombie may get a registered player skin. Works
 | `zskin:set_weight {id,weight}` | Relative odds among one player's skins (default 1). |
 | `zskin:set_health {id,health}` / `zskin:reset_health {id}` | Boss health for a skin (default: normal zombie health). |
 | `zskin:chance {value:N}` | Per mille chance that a spawned zombie gets a skin (default 15 = 1.5 %). |
+| `zskin:chance_type {type:"minecraft:drowned",value:N}` | Chance (per mille) for another mob type: zombie, husk, drowned, zombie_villager, parched (tag `zskin:skinnable`). Types other than zombie are off until set. The resource pack needs skins for that mob. |
+| `zskin:chance_game {value:N}`, `zskin:chance_type_game {type,value}` | Rates used only while the island is on (`#active` = 1). |
 | `zskin:base {value:N}` | Base weight added to each player's deaths (default 0). |
 
 A player's odds are proportional to their vanilla `Deaths` scoreboard, split between their skins by weight. Optional `equipment` in a stored entry is merged onto the zombie.
@@ -27,6 +29,8 @@ A player's odds are proportional to their vanilla `Deaths` scoreboard, split bet
 - Skin list: `storage zskin:config skins`.
 - `function zskin:pick` draws a skin into `storage zskin:tmp v`; `function zskin:spawn` (as the zombie) applies `zskin:tmp v` to it.
 - Tag `zskin.rolled` on a zombie stops it from being rolled.
+
+- `function zskin:island_on` / `zskin:island_off`: called by Muerte at game start and end to switch to the island rates.
 
 Used by the Muerte datapack (Avatars).
 

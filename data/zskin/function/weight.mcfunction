@@ -10,7 +10,7 @@ execute if score #flat zskin.main matches 1 run scoreboard players set #share zs
 scoreboard players set #sumw zskin.main 0
 data modify storage zskin:tmp tgt set value {}
 data modify storage zskin:tmp tgt.player set from storage zskin:tmp cur.player
-data modify storage zskin:tmp all set from storage zskin:config skins
+data modify storage zskin:tmp all set from storage zskin:tmp pool
 execute if data storage zskin:tmp all[0] run function zskin:sumw
 $scoreboard players set #w zskin.main $(weight)
 scoreboard players operation #w zskin.main *= #share zskin.main

@@ -14,8 +14,6 @@ function zskin:type_chance with storage zskin:tmp t
 execute if score #active zskin.main matches 1 run function zskin:type_chance_game with storage zskin:tmp t
 execute store result score #r zskin.main run random value 0..999
 execute unless score #r zskin.main < #c zskin.main run return 0
-execute store result score #n zskin.main run data get storage zskin:config skins
-execute unless score #n zskin.main matches 1.. run return 0
 function zskin:pick
 execute unless data storage zskin:tmp v run return 0
 function zskin:spawn

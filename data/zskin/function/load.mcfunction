@@ -8,7 +8,7 @@ scoreboard players set #4 zskin.main 4
 execute unless data storage zskin:config migrated if data storage muerte:config zombie_skins run function zskin:migrate
 
 # Defaults (never overwrite)
-execute unless score #chance zskin.main matches 0.. run scoreboard players set #chance zskin.main 20
+execute unless score #chance zskin.main matches 0.. run scoreboard players set #chance zskin.main 15
 execute unless score #base zskin.main matches 0.. run scoreboard players set #base zskin.main 0
 execute unless data storage zskin:config skins run data modify storage zskin:config skins set value []
 data modify storage zskin:config migrated set value 1b

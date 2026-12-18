@@ -17,7 +17,7 @@ Server-wide datapack: any spawned zombie may get a registered player skin. Works
 | `zskin:remove {id:"enta12"}`, `zskin:list`, `zskin:clear` | Remove, list, clear skins. |
 | `zskin:set_weight {id,weight}` | Relative odds among one player's skins (default 1). |
 | `zskin:set_health {id,health}` / `zskin:reset_health {id}` | Boss health for a skin (default: normal zombie health). |
-| `zskin:chance {value:N}` | Per mille chance that a spawned zombie gets a skin (default 20 = 2 %). |
+| `zskin:chance {value:N}` | Per mille chance that a spawned zombie gets a skin (default 15 = 1.5 %). |
 | `zskin:base {value:N}` | Base weight added to each player's deaths (default 0). |
 
 A player's odds are proportional to their vanilla `Deaths` scoreboard, split between their skins by weight. Optional `equipment` in a stored entry is merged onto the zombie.

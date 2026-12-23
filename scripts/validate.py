@@ -50,6 +50,7 @@ namespaces = {f.split(":")[0] for f in functions}
 
 own_item_tags = {p.stem for p in (ROOT / "data").rglob("tags/item/*.json")}
 own_block_tags = {p.stem for p in (ROOT / "data").rglob("tags/block/*.json")}
+own_item_tags |= {p.stem for p in (ROOT / "data").rglob("tags/entity_type/*.json")}
 # Vanilla tags known to be missing on the target server version (log: "Unknown item tag").
 BAD_VANILLA_TAGS = {"minecraft:music_discs"}
 

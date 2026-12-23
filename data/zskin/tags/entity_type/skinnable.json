@@ -7,6 +7,10 @@
     {
       "id": "minecraft:parched",
       "required": false
+    },
+    {
+      "id": "minecraft:frostbite",
+      "required": false
     }
   ]
 }
